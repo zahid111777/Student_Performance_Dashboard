@@ -1,0 +1,47 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Database
+*.db
+*.sqlite3
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+.next/
+out/
+
+# Misc
+*.log
+
+# Sensitive / private project docs (never commit these)
+code_explainer.md
+Student_Performance_Dashboard_Copilot_Prompt.md
+
+# API keys & secrets
+# backend/.env contains: SECRET_KEY, FERNET_KEY, GROQ_API_KEY,
+#   OPENROUTER_API_KEY, OPENAI_API_KEY, GEMINI_API_KEY
+backend/.env
